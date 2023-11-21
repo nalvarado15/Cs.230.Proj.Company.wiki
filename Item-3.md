@@ -1,21 +1,28 @@
-**# Core Items**
+# Core Items:
+
 
 1.Data Privacy and Platform Security:
+
 Our user’s privacy is a top priority at Innovix. We ensure that we protect our user’s personal information, such as names, addresses, contacts, and any other data collected by the app. We do not sell data to the third parties or depend on advertising to maintain or to grow our business. We will continue to develop and apply strong safety and security practices to avoid unintended results that create risks of harm.
 
 2.User Safety and Well-Being:
+
 We encourage all users to report any unacceptable behavior, such as harassment, abuse or harmful behaviors, on or off our platform so that the community team can investigate and take appropriate action. We want to make sure that our use feels safe and happy when using our app.
 
 3.Equal Treatment and Inclusivity:
+
 No matter your gender identity, sexual orientation, ethnicity, or background, we ensure that all our users are treated equally. With any mistreated action being reported, the account that user report will be locked.
 
 4.Anti-Fraud Measure:
+
 We are taking the issue of fraud very seriously. Our team will scan for fraud and review each and every member profile for red flag or suspicious profiles, activity and user reports. Users should ever send money to anyone that they don’t know well and haven’t met in person. We also encourage our users report anyone who has requested financial information.
 
 5.Underage Usage:
+
 Our dating app is for users 18+, we are committed to diligently upholding a community exclusively for adults. Our tools might encompass scans of profile to detect concerning language and images, manual examinations of suspicious profile, activities, and reports from users, as well as the capability to block email address, phone number, and other identifying information.
 
 6.Appropriate Content and Moderation:
+
 In this section, we ensure there are appropriate content within our platform and detail the specific rules and guidelines governing content moderation. This policy is involve in ensuring a respectful and secure environment for all users.
 
 ## Board - List 3 real people:
