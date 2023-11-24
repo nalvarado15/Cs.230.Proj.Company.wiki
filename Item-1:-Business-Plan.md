@@ -13,6 +13,7 @@ Driven by a desire to cultivate meaningful connections and enduring relationship
 ## Funding/External Opportunities 
 
 
+
 ## Team
 
 Kurt DelaCruz
@@ -33,6 +34,29 @@ Matthew is a current student at California State East Bay and is studying Comput
 
 ## Strategy
 
+### Case Study: [Bumble](https://pressbooks.nscc.ca/nsccprinciplesofmarketing2e/chapter/case-study-eharmony-targets-women/)
+Bumble is a dating app that has been successful in differentiating itself from the competition by focusing on women. The app requires women to make the first move, which has helped to create a more respectful and empowering environment for users.
+We learned a number of things from Bumble's success. First, it is important to have a clear niche and to tailor your app to the specific needs and interests of that niche. Second, it is important to create a safe and respectful environment for users. Third, it is important to be innovative and to experiment with new features and algorithms.
+
+### Key Milestones/Checkpoints
+Increase user engagement:
+Key Result 1: Increase the number of daily active users by 10%.
+Key Result 2: Increase the average time spent on the app by 5 minutes.
+Key Result 3: Reduce the number of users who churn (stop using the app) by 5%.
+
+Improve Quality of Matches:
+Key Result 1: Increase the number of successful matches (matches that lead to a conversation or date) by 15%.
+Key Result 2: Increase the number of users who report that they are satisfied with the quality of their matches by 10%.
+Key Result 3: Reduce the number of users who report that they have experienced bad behavior on the app by 5%.
+
+Increase User Satisfaction:
+Key Result 1: Increase Rate of dates with strong matches
+Key Result 2: Increase report on convenience with location and matches with users
+Key Result 3: Reduce the number of support tickets received from users.
+
+### Differentiation
+Our app will differentiate itself from the competition in a number of ways:
+Namely our Ai dating app will elevate the user experience and foster meaningful connections by employing advanced artificial intelligence to enhance engagement, match quality, and overall satisfaction. Specifically by analyzing users' preferences and behaviors to suggest relevant profiles, activities, and conversation topics, keeping them engaged and intrigued. Our Ai will also leverage location data to suggest matches and activities that align with their interests and convenience. By leveraging AI to enhance engagement, match quality, and user satisfaction, our dating app will revolutionize the way people connect and find meaningful relationships which is how our dating app is differentiated from the competition.
 
 ## Slogan
 
