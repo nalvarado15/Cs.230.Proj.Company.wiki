@@ -9,3 +9,12 @@ Ultimately the idea of our app came from the lack of dating apps that provide a 
 
 Driven by a desire to cultivate meaningful connections and enduring relationships, our dating app is committed to fostering authenticity, respect, and inclusivity. We believe in empowering individuals to present their genuine selves and interact with potential partners in a respectful and considerate manner. Our mission is to revolutionize the online dating landscape by nurturing deeper connections based on shared interests, values, and mutual understanding. Our guiding questions; How can we foster deeper and more authentic connections between users?, How can we create a safe and inclusive space for individuals from diverse backgrounds?, How can we leverage technology to enhance the dating experience without compromising authenticity?  serve as touchstones to direct our efforts ensuring that our app remains a safe and inclusive space for individuals from all backgrounds.
 
+## Funding/External Opportunities 
+
+
+## Team
+
+## Strategy
+
+
+## Slogan
