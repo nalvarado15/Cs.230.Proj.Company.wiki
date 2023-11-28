@@ -1,3 +1,5 @@
+
+
 # **Heartlink**
 
 
@@ -25,7 +27,7 @@ Kurt DelaCruz
 Kurt is a student at California State University East Bay pursuing a major in Computer Science. He received his Associates of Arts and Sciences degree at San Joaquin Delta Community College in Math & Sciences and Art & Humanities. Kurt also attends University of California of Berkeley through the ROTC program, where he learns and cultivates leadership and discipline skills. He has learned a lot from 3 jobs of retail experience cultivating his expertise in his service skills with individuals. In the result benefiting with his organization skills and responsibility to tackle the tasks at hand. He is one of the founders of Innovix, one of his goals is to become a cybersecurity analyst to protect the privacy and safety of individuals. His vision for Innovix is to become a safe place to meet new people and foster meaningful connections through innovative technology.
 
 Van Nguyen
-
+![IMG_8590](https://github.com/nalvarado15/Cs.230.Proj.Company/assets/71721931/04d7e979-4917-44da-a651-855adab06420)
 Van is currently pursuing a degree in computer science at Cal State Eastbay University. With a passion for technology and a strong desire to make a positive impact on people's lives. She understands the power of technology in bringing people closer together, and her goal is to harness this potential to help individuals connect on a deeper level. She is one fourth of the founding members of Heartlink. Her vision is to create a revolutionary dating app that transcends geographical boundaries, enabling people from all corners of the globe to find their true love.
 
 Nikolas Alvarado
