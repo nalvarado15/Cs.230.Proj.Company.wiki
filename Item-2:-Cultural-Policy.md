@@ -9,3 +9,12 @@ Core Values-
 
 Motivation-
 * As a Social Network company rooted in promoting inclusivity, respect, and innovation, Innovix provides a hand at need to find your partner you have been looking for through fostering a relationship with you and our community. We love to encourage kindness and honesty through our company and app to build companionship with each other and respect to all relationships equally. We fear ethical and diversity concerns within the company , but with that we as company ensure the app is inclusive, respectful, and ethical in its approach to all users, regardless of their background, is essential. As a company the issue of user safety and security also comes to mind, but the safety of users both online and offline is a concern, which we implemented features and policies to protect users from harassment, catfishing, and other safety issues.
+
+Summary in 6 words or less the company's culture-
+
+1. Innovative
+2. Understanding
+3. Integrity
+4. Kindness
+5. Equality
+6. Companionship
