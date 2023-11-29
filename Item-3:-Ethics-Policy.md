@@ -15,7 +15,7 @@ No matter your gender identity, sexual orientation, ethnicity, or background, we
 
 4.Anti-Fraud Measure:
 
-We are taking the issue of fraud very seriously. Our team will scan for fraud and review each and every member profile for red flag or suspicious profiles, activity and user reports. Users should ever send money to anyone that they don’t know well and haven’t met in person. We also encourage our users report anyone who has requested financial information.
+We are taking the issue of fraud very seriously. Our team will scan for fraud and review each and every member profile for red flag or suspicious profiles, activity and user reports. Users should ever send money to anyone that users don’t know well and haven’t met in person. We also encourage our users report anyone who has requested financial information.
 
 5.Underage Usage:
 
