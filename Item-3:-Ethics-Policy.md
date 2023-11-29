@@ -7,7 +7,7 @@ Our user’s privacy is a top priority at Innovix. We ensure that we protect our
 
 2.User Safety and Well-Being:
 
-We encourage all users to report any unacceptable behavior, such as harassment, abuse or harmful behaviors, on or off our platform so that the community team can investigate and take appropriate action. We want to make sure that our users feels safe and happy when using our app.
+We encourage all users to report any unacceptable behavior, such as harassment, abuse or harmful behaviors, on or off our platform so that the community team can investigate and take appropriate action. We want to make sure that our users feels safe and happy when using our app, HeartLink.
 
 3.Equal Treatment and Inclusivity:
 
