@@ -1,6 +1,6 @@
 ### Objective #1: Increase user engagement
-* Key Result 1: Increase the number of daily active users by 10%.
-* Key Result 2: Increase the average time spent on the app by 5 minutes.
+* Key Result 1: Increase the number of daily active users by 10%
+* Key Result 2: Increase the average time spent on the app by 10 minutes
 * Key Result 3: Reduce the number of users who churn (stop using the app) by 5%
 
 Experiment:
