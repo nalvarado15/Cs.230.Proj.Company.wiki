@@ -26,7 +26,7 @@ Driven by a desire to cultivate meaningful connections and enduring relationship
 
 Kurt is a student at California State University East Bay pursuing a major in Computer Science. He received his Associates of Arts and Sciences degree at San Joaquin Delta Community College in Math & Sciences and Art & Humanities. Kurt also attends University of California of Berkeley through the ROTC program, where he learns and cultivates leadership and discipline skills. He has learned a lot from 3 jobs of retail experience cultivating his expertise in his service skills with individuals. In the result benefiting with his organization skills and responsibility to tackle the tasks at hand. He is one of the founders of Innovix, one of his goals is to become a cybersecurity analyst to protect the privacy and safety of individuals. His vision for Innovix is to become a safe place to meet new people and foster meaningful connections through innovative technology.
 
-Van Nguyen
+### Van Nguyen
 
 <img src="https://github.com/nalvarado15/Cs.230.Proj.Company/assets/71721931/04d7e979-4917-44da-a651-855adab06420" width="480">
 
