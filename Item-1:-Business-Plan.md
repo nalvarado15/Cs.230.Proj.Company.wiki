@@ -39,7 +39,7 @@ Van is currently pursuing a degree in computer science at Cal State Eastbay Univ
 Nikolas Alvarado is one fourth of the founding members of Heartlink. One of their goals is to ensure diversity as well as finding a person place amongst the crowd. Heartlink's app is to ensure the people are heard and find their pair. They are a current student at California State East Bay studying Computer Science and Ethics and an avid member, leader, and Cultural Director in the Pilipinix American Student Association, sharing similar goals of inclusivity and sharing history about Filipino Culture in order to create connections within the community.
 
 ### Matthew Jian
-
+![](https://media.discordapp.net/attachments/392885180223717386/1179837043967270972/IMG_9062.jpg?ex=657b3bdf&is=6568c6df&hm=7e6714e01b743ed675565b590b1609187fbaf762bb0b0e9c7a3a8c8e5823c699&=&format=webp&width=512&height=683)
 Matthew is a current student at California State East Bay and is studying Computer Science. One of Matthew’s goals is to make sure peoples opinions are heard and to make sure they feel like they matter. Matthew currently serves as one of the four founding members of Innovix, a dating app where the goal is to make sure that people find their true romantic calling instead of being drafted in a sea of candidates.
 
 ## Strategy
