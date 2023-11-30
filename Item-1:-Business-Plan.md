@@ -22,19 +22,23 @@ Driven by a desire to cultivate meaningful connections and enduring relationship
 
 ## Team
 
-Kurt DelaCruz
+### Kurt DelaCruz
 
 Kurt is a student at California State University East Bay pursuing a major in Computer Science. He received his Associates of Arts and Sciences degree at San Joaquin Delta Community College in Math & Sciences and Art & Humanities. Kurt also attends University of California of Berkeley through the ROTC program, where he learns and cultivates leadership and discipline skills. He has learned a lot from 3 jobs of retail experience cultivating his expertise in his service skills with individuals. In the result benefiting with his organization skills and responsibility to tackle the tasks at hand. He is one of the founders of Innovix, one of his goals is to become a cybersecurity analyst to protect the privacy and safety of individuals. His vision for Innovix is to become a safe place to meet new people and foster meaningful connections through innovative technology.
 
 Van Nguyen
-![IMG_8590](https://github.com/nalvarado15/Cs.230.Proj.Company/assets/71721931/04d7e979-4917-44da-a651-855adab06420)
+
+<img src="https://github.com/nalvarado15/Cs.230.Proj.Company/assets/71721931/04d7e979-4917-44da-a651-855adab06420" width="480">
+
 Van is currently pursuing a degree in computer science at Cal State Eastbay University. With a passion for technology and a strong desire to make a positive impact on people's lives. She understands the power of technology in bringing people closer together, and her goal is to harness this potential to help individuals connect on a deeper level. She is one fourth of the founding members of Heartlink. Her vision is to create a revolutionary dating app that transcends geographical boundaries, enabling people from all corners of the globe to find their true love.
 
-Nikolas Alvarado
-![image](https://github.com/nalvarado15/Cs.230.Proj.Company/assets/131101011/25a26767-feb3-451a-9293-2e8f969ce4b7 | width=250x250)
+### Nikolas Alvarado
+
+<img src="https://github.com/nalvarado15/Cs.230.Proj.Company/assets/131101011/7eb5115a-f465-473c-9cee-c72abdc93daa" width="480">
+
 Nikolas Alvarado is one fourth of the founding members of Heartlink. One of their goals is to ensure diversity as well as finding a person place amongst the crowd. Heartlink's app is to ensure the people are heard and find their pair. They are a current student at California State East Bay studying Computer Science and Ethics and an avid member, leader, and Cultural Director in the Pilipinix American Student Association, sharing similar goals of inclusivity and sharing history about Filipino Culture in order to create connections within the community.
 
-Matthew Jian
+### Matthew Jian
 
 Matthew is a current student at California State East Bay and is studying Computer Science. One of Matthew’s goals is to make sure peoples opinions are heard and to make sure they feel like they matter. Matthew currently serves as one of the four founding members of Innovix, a dating app where the goal is to make sure that people find their true romantic calling instead of being drafted in a sea of candidates.
 
@@ -46,19 +50,20 @@ We learned a number of things from Bumble's success. First, it is important to h
 
 ### Key Milestones/Checkpoints
 Increase user engagement:
-Key Result 1: Increase the number of daily active users by 10%.
-Key Result 2: Increase the average time spent on the app by 5 minutes.
-Key Result 3: Reduce the number of users who churn (stop using the app) by 5%.
+* Key Result 1: Increase the number of daily active users by 10%
+* Key Result 2: Increase the average time spent on the app by 5 minutes
+* Key Result 3: Reduce the number of users who churn (stop using the app) by 5%
+
 
 Improve Quality of Matches:
-Key Result 1: Increase the number of successful matches (matches that lead to a conversation or date) by 15%.
-Key Result 2: Increase the number of users who report that they are satisfied with the quality of their matches by 10%.
-Key Result 3: Reduce the number of users who report that they have experienced bad behavior on the app by 5%.
+* Key Result 1: Increase the number of successful matches (matches that lead to a conversation or date) by 15%
+* Key Result 2: Increase the number of users who report that they are satisfied with the quality of their matches by 10%
+* Key Result 3: Reduce the number of users who report that they have experienced bad behavior on the app by 5%
 
 Increase User Satisfaction:
-Key Result 1: Increase Rate of dates with strong matches
-Key Result 2: Increase report on convenience with location and matches with users
-Key Result 3: Reduce the number of support tickets received from users.
+* Key Result 1: Increase Rate of dates with strong matches
+* Key Result 2: Increase report on convenience with location and matches with users
+* Key Result 3: Reduce the number of support tickets received from users
 
 ### Differentiation
 Our app will differentiate itself from the competition in a number of ways:
