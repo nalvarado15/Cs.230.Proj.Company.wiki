@@ -40,6 +40,7 @@ Nikolas Alvarado is one fourth of the founding members of Heartlink. One of thei
 
 ### Matthew Jian
 ![](https://media.discordapp.net/attachments/392885180223717386/1179837043967270972/IMG_9062.jpg?ex=657b3bdf&is=6568c6df&hm=7e6714e01b743ed675565b590b1609187fbaf762bb0b0e9c7a3a8c8e5823c699&=&format=webp&width=512&height=683)
+
 Matthew is a current student at California State East Bay and is studying Computer Science. One of Matthew’s goals is to make sure peoples opinions are heard and to make sure they feel like they matter. Matthew currently serves as one of the four founding members of Innovix, a dating app where the goal is to make sure that people find their true romantic calling instead of being drafted in a sea of candidates.
 
 ## Strategy
