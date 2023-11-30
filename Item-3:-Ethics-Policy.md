@@ -19,7 +19,7 @@ We are taking the issue of fraud very seriously. Our team will scan for fraud an
 
 5.Underage Usage:
 
-Our dating app is for users 18+, we are committed to diligently upholding a community exclusively for adults. Our tools might encompass scans of profile to detect concerning language and images, manual examinations of suspicious profile, activities, and reports from users, as well as the capability to block email address, phone number, and other identifying information.
+Our dating app is for users 18 or older, we are committed to diligently upholding a community exclusively for adults. Our tools might encompass scans of profile to detect concerning language and images, manual examinations of suspicious profile, activities, and reports from users, as well as the capability to block email address, phone number, and other identifying information.
 
 6.Appropriate Content and Moderation:
 
