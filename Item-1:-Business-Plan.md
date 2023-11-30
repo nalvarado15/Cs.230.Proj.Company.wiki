@@ -31,7 +31,7 @@ Van Nguyen
 Van is currently pursuing a degree in computer science at Cal State Eastbay University. With a passion for technology and a strong desire to make a positive impact on people's lives. She understands the power of technology in bringing people closer together, and her goal is to harness this potential to help individuals connect on a deeper level. She is one fourth of the founding members of Heartlink. Her vision is to create a revolutionary dating app that transcends geographical boundaries, enabling people from all corners of the globe to find their true love.
 
 Nikolas Alvarado
-
+![image](https://github.com/nalvarado15/Cs.230.Proj.Company/assets/131101011/25a26767-feb3-451a-9293-2e8f969ce4b7)
 Nikolas Alvarado is one fourth of the founding members of Heartlink. One of their goals is to ensure diversity as well as finding a person place amongst the crowd. Heartlink's app is to ensure the people are heard and find their pair. They are a current student at California State East Bay studying Computer Science and Ethics and an avid member, leader, and Cultural Director in the Pilipinix American Student Association, sharing similar goals of inclusivity and sharing history about Filipino Culture in order to create connections within the community.
 
 Matthew Jian
