@@ -11,7 +11,7 @@ We encourage all users to report any unacceptable behavior, such as harassment, 
 
 3.Equal Treatment and Inclusivity:
 
-No matter your gender identity, sexual orientation, ethnicity, or background, we ensure that all our users are treated equally. With any mistreated action being reported, the account that user report will be locked.
+No matter your gender identity, sexual orientation, ethnicity, or background, we ensure that all our users are treated equally. With any mistreated action being reported, the account that user report will be getting warning.
 
 4.Anti-Fraud Measure:
 
